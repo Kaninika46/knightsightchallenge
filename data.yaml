@@ -1,0 +1,6 @@
+path: C:/Users/KANINIKA/knightsight-anpr/dataset
+train: train/images
+val: val/images
+
+nc: 1 
+names: ['license_plate']
